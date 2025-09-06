@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Hamada-s-Portfolio/static/css/main.5581f580.css",
+    "main.js": "/Hamada-s-Portfolio/static/js/main.e17f7a5f.js",
+    "static/js/453.07fdac98.chunk.js": "/Hamada-s-Portfolio/static/js/453.07fdac98.chunk.js",
+    "static/media/hero.jpeg": "/Hamada-s-Portfolio/static/media/hero.507854d5a5a3b20cbd78.jpeg",
+    "static/media/logo.png": "/Hamada-s-Portfolio/static/media/logo.ee67496b144f7c68f462.png",
+    "index.html": "/Hamada-s-Portfolio/index.html",
+    "main.5581f580.css.map": "/Hamada-s-Portfolio/static/css/main.5581f580.css.map",
+    "main.e17f7a5f.js.map": "/Hamada-s-Portfolio/static/js/main.e17f7a5f.js.map",
+    "453.07fdac98.chunk.js.map": "/Hamada-s-Portfolio/static/js/453.07fdac98.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5581f580.css",
+    "static/js/main.e17f7a5f.js"
+  ]
+}
