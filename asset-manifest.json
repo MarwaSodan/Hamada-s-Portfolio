@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/Hamada-s-Portfolio/static/css/main.a12c9728.css",
-    "main.js": "/Hamada-s-Portfolio/static/js/main.066639a0.js",
+    "main.css": "/Hamada-s-Portfolio/static/css/main.ab24ad8a.css",
+    "main.js": "/Hamada-s-Portfolio/static/js/main.b6e5916d.js",
     "static/js/453.07fdac98.chunk.js": "/Hamada-s-Portfolio/static/js/453.07fdac98.chunk.js",
     "static/media/eagle-cast-iron.png": "/Hamada-s-Portfolio/static/media/eagle-cast-iron.dbf6a5fa4c5070659a69.png",
     "static/media/aqua-swimming.png": "/Hamada-s-Portfolio/static/media/aqua-swimming.ab1a802ae69da24b3773.png",
@@ -10,12 +10,12 @@
     "static/media/hero.jpeg": "/Hamada-s-Portfolio/static/media/hero.507854d5a5a3b20cbd78.jpeg",
     "static/media/logo.png": "/Hamada-s-Portfolio/static/media/logo.ee67496b144f7c68f462.png",
     "index.html": "/Hamada-s-Portfolio/index.html",
-    "main.a12c9728.css.map": "/Hamada-s-Portfolio/static/css/main.a12c9728.css.map",
-    "main.066639a0.js.map": "/Hamada-s-Portfolio/static/js/main.066639a0.js.map",
+    "main.ab24ad8a.css.map": "/Hamada-s-Portfolio/static/css/main.ab24ad8a.css.map",
+    "main.b6e5916d.js.map": "/Hamada-s-Portfolio/static/js/main.b6e5916d.js.map",
     "453.07fdac98.chunk.js.map": "/Hamada-s-Portfolio/static/js/453.07fdac98.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.a12c9728.css",
-    "static/js/main.066639a0.js"
+    "static/css/main.ab24ad8a.css",
+    "static/js/main.b6e5916d.js"
   ]
 }
